@@ -19,6 +19,10 @@
 </p>
 
 <p align="center">
+  <b>Türkçe</b> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <img src="store/screenshots/6.5/01-ozet.jpg" width="190" alt="Özet: harcama gücü ve kartlar">
   <img src="store/screenshots/6.5/02-kesime-kadar.jpg" width="190" alt="Kesime kadar harcama gücü">
   <img src="store/screenshots/6.5/04-takvim.jpg" width="190" alt="Takvim: kesim ve son ödemeler">
